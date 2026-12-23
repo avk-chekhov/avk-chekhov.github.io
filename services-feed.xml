@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-23T12:40:00+03:00">
+  <shop>
+    <name>Автосервис АВК</name>
+    <company>ИП Гордиков Артём Сергеевич</company>
+    <url>https://avk-chekhov.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Автосервис и техническое обслуживание</category>
+      <category id="2" parentId="1">Диагностика автомобиля</category>
+      <category id="3" parentId="1">Плановое ТО и замена масла</category>
+      <category id="4" parentId="1">Сход-развал 3D</category>
+    </categories>
+    <offers>
+      <offer id="diagnostika-30" available="true">
+        <name>Диагностика автомобиля по 30 пунктам</name>
+        <url>https://avk-chekhov.ru/diagnostika-avto-chekhov/</url>
+        <price>0</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://avk-chekhov.ru/og.jpg</picture>
+        <description>Бесплатная диагностика автомобиля по 30 пунктам в Чехове: проверка ходовой части, тормозной системы, технических жидкостей и компьютерная диагностика в Автосервисе АВК на Симферопольском шоссе, 1Б.</description>
+        <param name="Город">Чехов</param>
+      </offer>
+      <offer id="zamena-masla" available="true">
+        <name>Замена масла со своим маслом</name>
+        <url>https://avk-chekhov.ru/zamena-masla-chekhov/</url>
+        <price>1300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://avk-chekhov.ru/og.jpg</picture>
+        <description>Замена моторного масла со своим маслом в Чехове — 1 300 ₽. Также действует бесплатная замена масла по акции сервиса. Ежедневно с 10:00 до 21:00, запись без очередей.</description>
+        <param name="Город">Чехов</param>
+      </offer>
+      <offer id="planovoe-to" available="true">
+        <name>Плановое ТО автомобиля</name>
+        <url>https://avk-chekhov.ru/zamena-masla-chekhov/</url>
+        <price>2500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://avk-chekhov.ru/og.jpg</picture>
+        <description>Плановое техническое обслуживание легковых автомобилей и коммерческого транспорта до 5 тонн в Чехове — от 2 500 ₽. Замена масла и фильтров, проверка технических жидкостей и узлов.</description>
+        <param name="Город">Чехов</param>
+      </offer>
+      <offer id="shod-razval-3d" available="true">
+        <name>Сход-развал 3D</name>
+        <url>https://avk-chekhov.ru/shod-razval-chekhov/</url>
+        <price>2500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://avk-chekhov.ru/og.jpg</picture>
+        <description>Регулировка углов установки колёс на 3D-стенде в Чехове — 2 500 ₽. Для легковых автомобилей и коммерческого транспорта до 5 тонн. Симферопольское шоссе, 1Б.</description>
+        <param name="Город">Чехов</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
