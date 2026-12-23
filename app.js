@@ -17,16 +17,21 @@
   syncHeader();
   window.addEventListener("scroll", syncHeader, { passive: true });
 
+  let notBounceSent = false;
   function track(goal) {
-    if (!goal) return;
     try {
       if (typeof window.ym === "function") {
-        window.ym(metrikaId, "reachGoal", goal);
+        if (!notBounceSent) {
+          notBounceSent = true;
+          window.ym(metrikaId, "notBounce");
+        }
+        if (goal) window.ym(metrikaId, "reachGoal", goal);
       }
     } catch (err) {
       /* Metrika may be blocked; contact links still work. */
     }
   }
+
 
   document.addEventListener("click", function (event) {
     const target = event.target.closest("[data-goal]");
@@ -37,6 +42,7 @@
   const bookText = document.getElementById("book-text");
 
   function openModal(serviceName) {
+    track("open_booking");
     if (!modal) return;
     if (bookText) {
       bookText.textContent = serviceName

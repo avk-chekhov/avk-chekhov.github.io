@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Host: avk-chekhov.ru
+Sitemap: https://avk-chekhov.ru/sitemap.xml

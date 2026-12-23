@@ -853,3 +853,12 @@ a.btn {
     padding-top: 96px;
   }
 }
+
+/* FAQ */
+.faq-list { display: grid; gap: 12px; max-width: 860px; margin-top: 24px; }
+.faq-item { background: rgba(127,127,127,0.08); border: 1px solid rgba(127,127,127,0.22); border-radius: 14px; padding: 16px 20px; }
+.faq-item summary { cursor: pointer; font-weight: 700; list-style: none; position: relative; padding-right: 28px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 0; top: 0; font-size: 1.25em; line-height: 1; }
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p { margin: 12px 0 0; opacity: 0.85; }
