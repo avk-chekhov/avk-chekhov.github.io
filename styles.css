@@ -1165,3 +1165,112 @@ a.btn {
     gap: 16px;
   }
 }
+
+/* New Year holiday schedule */
+.holiday-schedule {
+  background: var(--bg-2);
+  border-top: 3px solid var(--accent);
+  border-bottom: 1px solid var(--line);
+  padding: 56px 0;
+}
+
+.holiday-grid {
+  display: grid;
+  gap: 32px;
+  align-items: center;
+}
+
+.holiday-copy .eyebrow {
+  color: var(--accent);
+  margin: 0 0 10px;
+}
+
+.holiday-schedule h2 {
+  margin: 0 0 24px;
+  color: #fff;
+}
+
+.holiday-list {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.holiday-list li {
+  background: #111;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: clamp(17px, 1.6vw, 20px);
+  line-height: 1.35;
+  color: #fff;
+}
+
+.holiday-date {
+  font-weight: 700;
+}
+
+.holiday-callout {
+  margin: 0 0 22px;
+  padding: 16px 18px;
+  border: 2px solid var(--accent);
+  border-radius: 12px;
+  background: rgba(228, 0, 0, 0.12);
+  color: #fff;
+  font-weight: 700;
+  font-size: clamp(17px, 1.6vw, 20px);
+  line-height: 1.4;
+}
+
+.holiday-phone {
+  font-size: clamp(20px, 2vw, 24px);
+  letter-spacing: 0.02em;
+  text-transform: none;
+  padding: 12px 26px;
+}
+
+.holiday-banner {
+  margin: 0;
+  justify-self: center;
+  width: 100%;
+  max-width: 380px;
+  border: 2px solid var(--accent);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #161616;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+}
+
+.holiday-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 900px) {
+  .holiday-grid {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    gap: 48px;
+  }
+
+  .holiday-banner {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 719px) {
+  .holiday-schedule {
+    padding: 40px 0;
+  }
+
+  .holiday-phone {
+    width: 100%;
+  }
+
+  .holiday-banner {
+    max-width: 340px;
+  }
+}
