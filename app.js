@@ -1,5 +1,5 @@
 (function () {
-  const metrikaId = (window.SITE && SITE.metrikaId) || 105570819;
+  const metrikaId = (window.SITE && SITE.metrikaId) || 115564823;
   const maxUrl =
     typeof MAX_URL === "string"
       ? MAX_URL

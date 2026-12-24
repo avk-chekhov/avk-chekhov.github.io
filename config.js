@@ -12,5 +12,5 @@ const SITE = {
   yandexReviews: "https://yandex.ru/maps/org/avk/81221438730/reviews/",
   yandexRoute:
     "https://yandex.ru/maps/org/avk/81221438730/",
-  metrikaId: 105570819,
+  metrikaId: 115564823,
 };
