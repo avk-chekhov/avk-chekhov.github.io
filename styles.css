@@ -1085,3 +1085,83 @@ a.btn {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+
+/* Shop photos (2026-12-25) */
+.shop-gallery,
+.page-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.shop-gallery figure,
+.page-photos figure {
+  position: relative;
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.shop-gallery img,
+.page-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.shop-gallery figcaption,
+.page-photos figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 12px 10px;
+  font-size: 13px;
+  line-height: 1.3;
+  color: #fff;
+  background: linear-gradient(180deg, rgba(22, 22, 22, 0) 0%, rgba(22, 22, 22, 0.88) 70%);
+  border-bottom: 3px solid var(--accent);
+}
+
+.page-photos.one {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 420px;
+}
+
+@media (min-width: 720px) {
+  .shop-gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .shop-gallery .shop-feature {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .shop-gallery .shop-feature img {
+    height: 100%;
+    aspect-ratio: auto;
+    position: absolute;
+    inset: 0;
+  }
+
+  .shop-gallery figcaption,
+  .page-photos figcaption {
+    font-size: 15px;
+    padding: 36px 16px 12px;
+  }
+
+  .page-photos.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 760px;
+    gap: 16px;
+  }
+}
