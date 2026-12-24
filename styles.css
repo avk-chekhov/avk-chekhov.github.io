@@ -1274,3 +1274,113 @@ a.btn {
     max-width: 340px;
   }
 }
+
+/* Holiday announcement bar (top of first screen, above sticky header) */
+.holiday-bar {
+  position: relative;
+  z-index: 41;
+  background: #161616;
+  color: #fff;
+  border-bottom: 2px solid #e40000;
+  font-family: var(--font);
+}
+.holiday-bar[hidden],
+html[data-holiday="4"] .holiday-bar {
+  display: none !important;
+}
+.holiday-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 18px;
+  padding: 8px 0;
+}
+.holiday-bar-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 500;
+  text-align: center;
+  color: #fff;
+  text-wrap: balance;
+}
+.holiday-bar-brand {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 7px 2px;
+  border-radius: 4px;
+  background: #e40000;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+.holiday-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+.holiday-bar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+.holiday-bar-btn:hover,
+.holiday-bar-btn:focus-visible {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+.holiday-bar-phone {
+  background: #e40000;
+  border-color: #e40000;
+}
+.holiday-bar-phone:hover,
+.holiday-bar-phone:focus-visible {
+  background: #c40000;
+  border-color: #c40000;
+}
+@media (min-width: 1100px) {
+  .holiday-bar-inner {
+    flex-wrap: nowrap;
+  }
+}
+@media (max-width: 1099px) {
+  .holiday-bar-inner {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding: 7px 0 8px;
+  }
+  .holiday-bar-text {
+    flex: 1 1 100%;
+    font-size: 13px;
+  }
+}
+@media (max-width: 719px) {
+  .holiday-bar-inner {
+    padding: 7px 0 8px;
+  }
+  .holiday-bar-text {
+    font-size: 12.5px;
+    line-height: 1.35;
+  }
+  .holiday-bar-btn {
+    min-height: 30px;
+    padding: 3px 10px;
+    font-size: 13px;
+  }
+}
